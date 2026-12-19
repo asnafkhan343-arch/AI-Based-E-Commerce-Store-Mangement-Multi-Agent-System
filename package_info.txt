@@ -1,0 +1,6 @@
+Starter package v0.1
+Project: AI-Based E-Commerce Store Management Multi-Agent System
+Frontend: React 18 CDN
+Backend: Python FastAPI
+Database target: MySQL
+Demo fallback: SQLite
