@@ -4,7 +4,7 @@
 
 This repository contains the first working milestone of our Final Year Project. It implements secure admin authentication, full product management (CRUD with image uploads & category linkage), basic inventory management (available stock, configurable low-stock thresholds, alerts, CSV export), and a modular architecture ready for Phase 2 Multi-Agent AI integration.
 
----
+
 
 ## 1. Scope Implemented vs Planned
 
