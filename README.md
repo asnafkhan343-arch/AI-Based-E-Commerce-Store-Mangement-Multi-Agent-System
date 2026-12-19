@@ -1,6 +1,6 @@
 # StorePro AI — AI-Based E-Commerce Store Management Multi-Agent System
 
-**Mid-Term FYP Milestone (First 20–25% Implementation)**
+**Mid-Term FYP Milestone 
 
 This repository contains the first working milestone of our Final Year Project. It implements secure admin authentication, full product management (CRUD with image uploads & category linkage), basic inventory management (available stock, configurable low-stock thresholds, alerts, CSV export), and a modular architecture ready for Phase 2 Multi-Agent AI integration.
 
@@ -54,7 +54,7 @@ This repository contains the first working milestone of our Final Year Project. 
 
 ## 3. Project Structure
 
-```text
+
 AI_Ecommerce_FYP_Midterm_Starter/
 ├── backend/
 │   ├── app/
@@ -86,8 +86,6 @@ AI_Ecommerce_FYP_Midterm_Starter/
 │   └── vite.config.js
 └── docs/                         # FYP mid-term docs, diagrams, report & slides
 ```
-
----
 
 ## 4. Database Setup (MySQL 8.0)
 
@@ -146,9 +144,6 @@ Open: `http://localhost:5173`
 - **Email:** `admin@storepro.ai`
 - **Password:** `Admin@123`
 
-*(Stored securely as a `bcrypt` hash — never plaintext.)*
-
----
 
 ## 7. Running Automated Tests
 
